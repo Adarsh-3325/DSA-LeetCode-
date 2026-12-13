@@ -1,7 +1,3 @@
 # Write your MySQL query statement below
-SELECT
-    name
-FROM
-    Customer
-WHERE
-    referee_id != 2 || referee_id is null;
+SELECT name FROM Customer
+WHERE referee_id IS NULL || referee_id != 2;
